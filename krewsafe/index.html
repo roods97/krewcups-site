@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Unlisted: nothing on the site links here, and search engines are told not to index it. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <title>KrewSafe · Krew Cups</title>
+    <meta
+      name="description"
+      content="Ride check-in, a live roll call and stop alerts for club group rides. Free for every club."
+    />
+    <link rel="icon" type="image/png" href="/assets/krewcup-logo-transparent-D4JELKim.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700;800&display=swap"
+    />
+    <script type="module" crossorigin src="/assets/krewsafe-D0PkIAr7.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="stylesheet" crossorigin href="/assets/krewsafe-CEQxZvA5.css">
+  </head>
+  <body>
+    <header class="hero-band">
+      <div class="wrap">
+        <nav class="nav" aria-label="Main">
+          <a class="logo" href="../" aria-label="Krew Cups home">
+            <span class="logo-badge"><img src="/assets/krewcup-logo-transparent-D4JELKim.png" alt="" /></span>
+            Krew Cups
+          </a>
+        </nav>
+        <div class="hero">
+          <div>
+            <p class="eyebrow">KrewSafe · by Krew Cups · Perth pilot 2027</p>
+            <h1>Nobody gets <span>left behind.</span></h1>
+            <p class="lede">Ride check-in, a live roll call and stop alerts for club group rides. Built into the app your riders already use for coffee. Free for every club.</p>
+            <div class="tags">
+              <span class="pill">Automatic check-in</span><span class="pill">Live roll call</span><span class="pill">Stop alerts</span><span class="pill">Incident reports</span>
+            </div>
+          </div>
+          <div class="rollcard" aria-label="Example roll call">
+            <header><b>Saturday Hills Bunch</b><span class="muted">47 km · 11 riders</span></header>
+            <div class="rrow"><span>Kate M. · leader</span><span class="pill st-ok">With group</span></div>
+            <div class="rrow"><span>Tom R. · sweep</span><span class="pill st-ok">With group</span></div>
+            <div class="rrow"><span>Ben A.</span><span class="pill st-warn">1.2 km behind</span></div>
+            <div class="rrow"><span>Priya S.</span><span class="pill st-idle">Peeled off</span></div>
+            <div class="rrow"><span>Sam K.</span><span class="pill st-alert">Stopped 3 min</span></div>
+            <div class="rrow"><span>+ 6 more</span><span class="pill st-ok">With group</span></div>
+            <p class="note" style="margin-top: 8px">Example ride. Names are illustrative.</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="wrap">
+          <p class="eyebrow">The leader's problem</p>
+          <h2>Thirty riders. One leader. No way to count.</h2>
+          <div class="problem">
+            <div><h3>Riders drop off silently</h3><p>Someone punctures at the back, waves the bunch on, and nobody notices for twenty minutes.</p></div>
+            <div><h3>Head counts live in memory</h3><p>AusCycling's Group Ride Guidelines ask leaders to record who rode. Most clubs rely on a WhatsApp thread and a good memory.</p></div>
+            <div><h3>Paperwork after the worst day</h3><p>After a crash the leader has one day to send AusCycling's incident form, usually a PDF filled in from memory.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tinted">
+        <div class="wrap">
+          <p class="eyebrow">How a ride works</p>
+          <h2>From the start line to the cafe</h2>
+          <ol class="steps">
+            <li><div><h3>Check in without tapping</h3><p>Ten minutes before the start, riders whose phone is at the meeting point are checked in automatically. Late riders are picked up when they join the route.</p></div><span class="pill ph-v1">Pilot</span></li>
+            <li><div><h3>A live roll call for the leader</h3><p>With the group, behind, peeled off, stopped. Riders who leave the route are marked as peeled off. Riders without a phone are ticked by hand.</p></div><span class="pill ph-v1">Pilot</span></li>
+            <li><div><h3>Stop alerts</h3><p>If a rider stops while the bunch rides on, their phone asks "Are you OK?" after one minute. Two minutes without an answer and the leader is alerted with their location and emergency contact.</p></div><span class="pill ph-v1">Pilot</span></li>
+            <li><div><h3>Help in a few taps</h3><p>Call 000 is always the first button. Below it: injured, can you ride on, need a lift, bike damaged, anyone else involved. If the leader doesn't respond, the alert moves to the sweep, then the whole group.</p></div><span class="pill ph-v1">Pilot</span></li>
+            <li><div><h3>The incident report writes itself</h3><p>Time, place, route, who was riding and what happened are pre-filled in AusCycling's format. The leader checks it and sends it, inside the one-day deadline.</p></div><span class="pill ph-v1">Pilot</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="demo-head">
+            <div>
+              <p class="eyebrow">See it on a ride</p>
+              <h2>One ride, start to finish</h2>
+            </div>
+            <div class="demo-steps" role="group" aria-label="Ride stages" id="ks-steps"></div>
+          </div>
+          <div class="demo">
+            <div class="map">
+              <svg viewBox="0 0 640 380" role="img" aria-label="Map of the ride with rider positions">
+                <rect width="640" height="380" fill="var(--map)" />
+                <path d="M0 300 L640 250 M120 0 L170 380 M420 0 L470 380" stroke="var(--line)" stroke-width="10" fill="none" />
+                <path id="ks-route" d="M60 320 C 140 320, 150 240, 220 230 S 330 260, 360 190 S 430 80, 520 90 S 600 160, 590 230" stroke="var(--route)" stroke-width="12" stroke-linecap="round" fill="none" />
+                <path id="ks-peel" d="M220 230 C 230 270, 250 320, 290 350" stroke="var(--route)" stroke-width="5" stroke-dasharray="6 7" fill="none" />
+                <g id="ks-zone" opacity="0">
+                  <path id="ks-zone-path" d="" stroke="var(--warn)" stroke-width="12" stroke-linecap="round" fill="none" opacity=".55" />
+                </g>
+                <g transform="translate(60 320)"><circle r="9" fill="var(--deep)" /><text x="14" y="5" font-size="14" font-weight="600" fill="var(--ink)">Start</text></g>
+                <g transform="translate(590 230)"><rect x="-10" y="-10" width="20" height="20" rx="4" fill="var(--accent)" /><text x="-14" y="30" font-size="14" font-weight="600" fill="var(--ink)" text-anchor="end">Cafe</text></g>
+                <g id="ks-riders"></g>
+              </svg>
+              <div class="map-cap"><h3 id="ks-cap-title"></h3><p class="muted" id="ks-cap-text"></p></div>
+            </div>
+            <div class="demo-side">
+              <div class="panel">
+                <h3><span>Roll call</span><span class="muted" id="ks-count"></span></h3>
+                <div id="ks-roll"></div>
+              </div>
+              <div class="phone"><div class="screen" id="ks-phone"></div></div>
+            </div>
+          </div>
+          <p class="note" style="margin-top: 16px">Simulated ride with illustrative names and places.</p>
+        </div>
+      </section>
+
+      <section class="tinted">
+        <div class="wrap">
+          <p class="eyebrow">Roadmap</p>
+          <h2>Where KrewSafe is going</h2>
+          <div class="phases">
+            <div class="phase lead">
+              <span class="pill ph-v1">Pilot · 2027</span>
+              <h3>Ride check-in and stop alerts</h3>
+              <ul>
+                <li>Automatic check-in at the start, or on joining the route</li>
+                <li>Live roll call for leaders and co-leaders</li>
+                <li>Stop alerts with one-tap triage</li>
+                <li>Alerts that escalate: leader, sweep, then the group</li>
+                <li>Emergency contacts on hand during the ride</li>
+                <li>Incident report drafted in AusCycling's format</li>
+              </ul>
+            </div>
+            <div class="phase">
+              <span class="pill ph-v11">After the pilot</span>
+              <h3>Safe home, shared reports</h3>
+              <ul>
+                <li>"Are you home?" check for riders who peel off and then stop</li>
+                <li>Riders involved and witnesses add their own statements</li>
+                <li>Neutral zones with a speed cap, marked on the route</li>
+                <li>Hazard warnings on approach: roadworks, bad descents, pinch points</li>
+              </ul>
+            </div>
+            <div class="phase">
+              <span class="pill ph-v2">Next</span>
+              <h3>Head units, drivers, events</h3>
+              <ul>
+                <li>Garmin Edge data field: neutral zones, hazards and check-in on the bars</li>
+                <li>Driver awareness: Garmin LiveTrack to Waze today, and a route hazard feed piloted with a road authority partner</li>
+                <li>Event mode for AusCycling and Triathlon Australia events</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="audiences">
+            <div>
+              <p class="eyebrow">For clubs and ride leaders</p>
+              <h3>Lead the ride. Let the app count.</h3>
+              <ul>
+                <li>A participant record for every ride, kept with no effort</li>
+                <li>Know within minutes when someone is missing</li>
+                <li>Emergency contacts on your phone during the ride, not in a spreadsheet at home</li>
+                <li>Incident reports that take minutes, not an evening</li>
+              </ul>
+            </div>
+            <div>
+              <p class="eyebrow">For AusCycling and CyclingWest</p>
+              <h3>Guidelines that clubs actually follow</h3>
+              <ul>
+                <li>Participant records that match the Group Ride Guidelines</li>
+                <li>More incidents reported, sooner, in a consistent format</li>
+                <li>Better data on where and how club rides go wrong</li>
+                <li>Fewer, better-documented incidents across affiliated clubs</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section style="padding-top: 0">
+        <div class="wrap">
+          <p class="eyebrow">Compliance</p>
+          <h2>Fit with AusCycling's Group Ride Guidelines</h2>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Guideline</th><th>Today</th><th>With KrewSafe</th></tr></thead>
+              <tbody>
+                <tr><td>Record the participants of every club group ride</td><td>Memory, chat threads, paper</td><td>Kept automatically from check-in. The leader can add or remove riders by hand.</td></tr>
+                <tr><td>Report any crash or injury on the Incident Report Form within one day</td><td>PDF filled in from memory and emailed</td><td>Draft pre-filled from the ride, in the form's layout. The leader reviews and sends it, with a deadline reminder.</td></tr>
+                <tr><td>Ride leaders and their responsibilities</td><td>Agreed verbally</td><td>Named leader and co-leaders (such as a sweep) on each ride, who receive alerts in order.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="tinted">
+        <div class="wrap">
+          <p class="eyebrow">Privacy by design</p>
+          <h2>Tracked for the ride, then forgotten</h2>
+          <div class="trust">
+            <div><b>Opt-in</b><p class="muted">Riders choose to share their location once per club. Riders who don't still appear on the roll call.</p></div>
+            <div><b>7 days</b><p class="muted">Ride tracks are deleted after a week, and are cropped so they never show where a rider lives.</p></div>
+            <div><b>Ride only</b><p class="muted">Leaders see emergency contacts only during a live ride or an open incident.</p></div>
+            <div><b>No health data</b><p class="muted">No medical notes are collected. Krew Cups is not an emergency service: in an emergency, call 000.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="free">
+        <div class="wrap">
+          <h2>Free for every club. Always.</h2>
+          <div class="stack">
+            <p>Safety is never behind a paywall. KrewSafe is paid for by coffee orders through Krew Cups, the app that lets riders order ahead to the cafe stop.</p>
+            <p>We're looking for one Perth club to run the 2027 pilot with us.</p>
+            <div><a class="cta" href="mailto:info@krewcups.com?subject=KrewSafe%20pilot">Become a pilot club</a></div>
+            <p class="small">Or email <strong>info@krewcups.com</strong></p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="wrap">
+      <span>© 2026 Krew Cups · Made in Perth, WA</span>
+    </footer>
+  </body>
+</html>
